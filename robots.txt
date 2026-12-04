@@ -2,6 +2,11 @@ User-agent: *
 Allow: /
 Disallow: /wesco/
 
+# Naver search crawler
+User-agent: Yeti
+Allow: /
+Disallow: /wesco/
+
 # Specifically allow AI search crawlers
 User-agent: GPTBot
 Allow: /
@@ -27,6 +32,5 @@ User-agent: Google-Extended
 Allow: /
 Disallow: /wesco/
 
-# Sitemap and AI summary
+# Sitemap
 Sitemap: https://www.jksoft.io/sitemap.xml
-Sitemap: https://www.jksoft.io/llms.txt

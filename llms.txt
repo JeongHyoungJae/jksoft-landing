@@ -1,19 +1,19 @@
 # JKSoft
 
-> JKSoft is a next-generation technology company focused on multi-tenant SaaS platforms and automated AEO (Answer Engine Optimization) & GEO (Generative Engine Optimization) / AI Optimization (AIO).
+> JKSoft is a next-generation technology company focused on cloud SaaS & on-premise web CMS platforms and automated AEO (Answer Engine Optimization) & GEO (Generative Engine Optimization) / AI Optimization (AIO).
 
 ## Core Identity
 - **Organization**: JKSoft
-- **Core Product**: VIBE CMS (AEO/GEO-Automated Multitenant CMS, PWA)
+- **Core Product**: VIBE CMS (AEO/GEO-Automated Web CMS Platform — Cloud SaaS & On-Premise)
 - **Innovative Service**: AEO · GEO / AI Optimization (AIO)
 - **Representative**: Jeong Hyoung Jae (Tech Lead / Software Architect)
 
 ## Services and Solutions
 
-### 1. VIBE CMS (AEO/GEO-Automated Multitenant CMS, PWA)
-A scalable, modular SaaS platform architecture that automatically turns official website content into AI-ready structured data for AEO and GEO.
+### 1. VIBE CMS (AEO/GEO-Automated Web CMS Platform, PWA)
+A scalable, modular platform architecture that automatically turns official website content into AI-ready structured data for AEO and GEO, supporting both Cloud SaaS subscriptions and dedicated On-Premise / Private Cloud deployments.
 - Automated AEO & GEO optimization upon content creation/update
-- Multi-tenant data isolation
+- Flexible deployment: Cloud SaaS (multi-tenant isolation) & On-Premise (dedicated server / enterprise security compliance)
 - Modular service architecture
 - High-performance admin dashboard & 4-language AI translation (KO, EN, JA, ZH)
 

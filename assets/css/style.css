@@ -326,6 +326,22 @@ nav.scrolled {
   flex: 1;
   min-width: 0;
 }
+.hero-split .hero-text h1 {
+  font-size: clamp(28px, 4vw, 50px);
+  line-height: 1.22;
+  margin-bottom: 18px;
+}
+.hero-subheadline {
+  font-size: clamp(16px, 1.7vw, 19px);
+  font-weight: 700;
+  color: var(--navy);
+  line-height: 1.55;
+  margin-bottom: 16px;
+  max-width: 580px;
+}
+.hero-subheadline .highlight-brand {
+  color: var(--emerald-active);
+}
 .hero-split .hero-text p {
   margin-left: 0;
 }
@@ -355,6 +371,14 @@ nav.scrolled {
     text-align: center;
   }
   .hero-split .hero-text p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-split .hero-subheadline {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-split .hero-highlights {
     margin-left: auto;
     margin-right: auto;
   }
@@ -409,8 +433,127 @@ nav.scrolled {
   font-size: 18px;
   color: var(--text-secondary);
   max-width: 580px;
-  margin: 0 auto 40px;
+  margin: 0 auto 24px;
   line-height: 1.8;
+}
+
+/* ===== Term Tooltips (AEO / GEO) ===== */
+.term-tooltip {
+  position: relative;
+  display: inline-block;
+}
+.term-tooltip-trigger {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 700;
+  color: var(--navy);
+  border-bottom: 1.5px dashed var(--emerald);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.term-tooltip-trigger:hover,
+.term-tooltip.is-open .term-tooltip-trigger,
+.term-tooltip.is-hover .term-tooltip-trigger {
+  color: var(--emerald-active);
+  border-bottom-color: var(--emerald-active);
+}
+.term-tooltip-icon {
+  width: 15px;
+  height: 15px;
+  font-size: 10px;
+  font-weight: 800;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--emerald-50);
+  border: 1px solid var(--border-emerald);
+  color: var(--emerald-active);
+  line-height: 1;
+}
+.term-tooltip-popover {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(calc(-50% + var(--tooltip-shift, 0px))) translateY(4px);
+  z-index: 30;
+  width: 280px;
+  max-width: calc(100vw - 32px);
+  padding: 14px 16px;
+  background: #ffffff;
+  border: 1px solid var(--border-emerald);
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  text-align: left;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+}
+.term-tooltip-popover strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+.term-tooltip.is-open .term-tooltip-popover,
+.term-tooltip.is-hover .term-tooltip-popover {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateX(calc(-50% + var(--tooltip-shift, 0px))) translateY(0);
+}
+
+/* ===== Hero Highlights ===== */
+.hero-highlights {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 580px;
+  margin: 0 0 32px;
+  padding: 16px 18px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-glass);
+  border-radius: 14px;
+  text-align: left;
+}
+.hero-highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+.hero-highlight-item strong {
+  color: var(--navy);
+  font-weight: 700;
+}
+.hero-highlight-check {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--emerald-50);
+  border: 1px solid var(--border-emerald);
+  color: var(--emerald-active);
+  font-size: 11px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 .hero-buttons {
   display: flex;
@@ -619,7 +762,7 @@ section {
   box-shadow: var(--shadow-md);
 }
 .stat-number {
-  font-size: 40px;
+  font-size: clamp(24px, 3vw, 38px);
   font-weight: 800;
   background: var(--gradient-brand);
   -webkit-background-clip: text;
@@ -627,6 +770,7 @@ section {
   background-clip: text;
   margin-bottom: 6px;
   line-height: 1.2;
+  word-break: keep-all;
 }
 .stat-label {
   font-size: 13px;

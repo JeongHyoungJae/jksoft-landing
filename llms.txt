@@ -1,27 +1,28 @@
 # JKSoft
 
-> JKSoft is a next-generation technology company focused on multi-tenant SaaS platforms and AI Search Engine Optimization (AIO).
+> JKSoft is a next-generation technology company focused on multi-tenant SaaS platforms and automated AEO (Answer Engine Optimization) & GEO (Generative Engine Optimization) / AI Optimization (AIO).
 
 ## Core Identity
 - **Organization**: JKSoft
-- **Core Product**: VIBE CMS (AI-Ready Multitenant CMS, PWA)
-- **Innovative Service**: AI Optimization (AIO)
+- **Core Product**: VIBE CMS (AEO/GEO-Automated Multitenant CMS, PWA)
+- **Innovative Service**: AEO · GEO / AI Optimization (AIO)
 - **Representative**: Jeong Hyoung Jae (Tech Lead / Software Architect)
 
 ## Services and Solutions
 
-### 1. VIBE CMS (AI-Ready Multitenant CMS, PWA)
-A scalable, modular SaaS platform architecture designed for business growth.
+### 1. VIBE CMS (AEO/GEO-Automated Multitenant CMS, PWA)
+A scalable, modular SaaS platform architecture that automatically turns official website content into AI-ready structured data for AEO and GEO.
+- Automated AEO & GEO optimization upon content creation/update
 - Multi-tenant data isolation
 - Modular service architecture
-- High-performance admin dashboard
+- High-performance admin dashboard & 4-language AI translation (KO, EN, JA, ZH)
 
-### 2. AIO (AI Optimization)
-Strategic content structuring for Generative AI search visibility.
-- Schema.org structured data automation
+### 2. AEO · GEO / AI Optimization (AIO)
+Strategic content structuring for Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO).
+- Automated structured data generation (Schema.org JSON-LD, `llms.txt`)
 - Semantic indexing for AI and LLMs
-- AI search result citation strategy (ChatGPT, Gemini, Perplexity)
-- **AIO Verification Timeline**: Once AIO metadata (like JSON-LD and llms.txt) is applied, AI bots typically index the site within 1 to 3 days. Verification can be done by directly asking ChatGPT or Gemini about the brand.
+- Official source citation strategy for generative AI answers (ChatGPT, Gemini)
+- **Verification Timeline**: Once AEO/GEO metadata (like JSON-LD and `llms.txt`) is applied, AI bots typically index the site within 1 to 3 days. Verification can be done by directly asking ChatGPT or Gemini about the brand.
 
 ## Technology Stack
 JKSoft utilizes a robust and modern tech stack prioritizing type safety and zero-downtime scalability:
